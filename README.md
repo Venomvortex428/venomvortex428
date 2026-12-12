@@ -3,7 +3,8 @@
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&duration=2000&pause=2000&color=7C13B1&width=435&lines=we+wont+forget++each+other%2C+right%3F;if+i+disappear+will+you+look+for+me%3F;Progress+is+better+than+perfection.;small+steps+still+move+you+forward." alt="Typing SVG" /></a>
 <img width="1712" height="88" alt="minecraft-text" src="https://github.com/user-attachments/assets/328a297c-2eff-4647-9b6c-26f0a68f1c69" />
 https://colormytree.me/2026/01M8W8RZK8DPVJ57D0JNH49RV2
-<img width="735" height="413" alt="WhatsApp Image 2026-12-12 at 3 08 26 PM" src="https://github.com/user-attachments/assets/50eca67b-6f27-4e93-ae4d-e93c04797da0" />
+<img width="735" height="413" alt="WhatsApp Image 2026-12-12 at 3 39 31 PM" src="https://github.com/user-attachments/assets/24ffa7d2-dcb8-43fc-882d-ef804d7f9b09" />
+
 
 
 <img width="192" height="240" alt="pony-town-the mariner {RW oc c+h-trot-blinking-padded-toy473-4x" src="https://github.com/user-attachments/assets/5d2655f3-36d8-4a45-a404-7b973e4e9536" />
