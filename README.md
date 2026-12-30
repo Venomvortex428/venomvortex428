@@ -20,8 +20,5 @@
 <div align="center">
 
 <p> </p>
-    <i>
-      .<a href="https://cz.pinterest.com/venomvortex738/_created/">pinterest</a> 
-      <a href="https://link.brawlstars.com/?supercell_id&p=23-3ebb73d1-3900-4d24-8467-bbb38fda2fce">brawlstars</a> 
-      <a href="YOUR_ATABOOK_LINK">atabook</a>.
+    <i>.<a href="https://cz.pinterest.com/venomvortex738/_created/">pinterest</a> <a href="https://link.brawlstars.com/?supercell_id&p=23-3ebb73d1-3900-4d24-8467-bbb38fda2fce">brawlstars</a> <a href="YOUR_ATABOOK_LINK">atabook</a>.
 
