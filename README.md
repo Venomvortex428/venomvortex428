@@ -1,7 +1,8 @@
-<img width="800" height="269" alt="pixel-art (1)" src="https://github.com/user-attachments/assets/97cc5e9a-697f-4b31-8370-88a4d6426c80" />
+<div align="center"> wip yall
 
+  <!-- Your Rad-X banner image goes above or right here -->
 
-  <details>
+  <details align="center">
     <summary><i>.fandoms i'm in</i></summary>
     <br>
     <p>
@@ -16,9 +17,14 @@
     </p>
   </details>
 
+  <br>
+
+  <p align="center">
+    <i>
+      .<a href="YOUR_PINTEREST_LINK">pinterest</a> 
+      <a href="YOUR_BRAWLSTARS_LINK">brawlstars</a> 
+      <a href="YOUR_ATABOOK_LINK">atabook</a>.
+    </i>
+  </p>
+
 </div>
-<div align="center">
-
-<p> </p>
-    <i>.<a href="https://cz.pinterest.com/venomvortex738/_created/">pinterest</a> <a href="https://link.brawlstars.com/?supercell_id&p=23-3ebb73d1-3900-4d24-8467-bbb38fda2fce">brawlstars</a> <a href="YOUR_ATABOOK_LINK">atabook</a>.
-
