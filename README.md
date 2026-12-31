@@ -28,7 +28,7 @@
       <a href="https://vortexvenom428.atabook.org/">atabook</a>
     </i>
   </p>
- <img width="498" height="413" alt="Bs Think Hmm Hm Thinkinh Brawl Stars Pins GIF - Bs think hmm hm thinkinh brawl stars pins - Descobrir e Compartilhar GIFs" src="https://github.com/user-attachments/assets/6f79086e-f6c6-48a3-af36-2c7ccc38c1c0" />
+<img width="498" height="413" alt="BsThinkHmmHmThinkinhBrawlStarsPinsGIF-Bsthinkhmmhmthinkinhbrawlstarspins-DescobrireCompartilharGIFs-ezgif com-remove-background" src="https://github.com/user-attachments/assets/c7474779-2adf-4444-97b1-ed3c2d60530a" />
 
 
 </div>
