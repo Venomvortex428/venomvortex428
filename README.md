@@ -11,18 +11,22 @@
 <img width="1712" height="88" alt="minecraft-text" src="https://github.com/user-attachments/assets/c562f14e-cd6f-4dad-972d-661d77764abd" />
 
   <details align="center">
-    <summary><i>.fandoms i'm in</i></summary>
+    <summary><i>fandoms i'm in or youtubers i watch</i></summary>
     <br>
     <p>
       rain world , 
       brawl stars , 
       fallout , 
-      courtreezy , 
       the owl house , 
       she-ra , 
       amphibia , 
       deltarune,
-      carmen sandiego
+      carmen sandiego,
+      youtubers:
+      layze,
+      dorisxchi,
+      2swag,
+      courtreezy
     </p>
   </details>
 
@@ -39,7 +43,7 @@
 
 </div>
   <details align="center">
-    <summary><i>.my epik friends</i></summary>
+    <summary><i>my epik friends</i></summary>
     <br>
     <p>
       <i>
