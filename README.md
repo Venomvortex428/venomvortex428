@@ -25,8 +25,22 @@
     <i>
       .<a href="https://cz.pinterest.com/venomvortex738/_created/">pinterest</a> 
       <a href="https://link.brawlstars.com/?supercell_id&p=23-3ebb73d1-3900-4d24-8467-bbb38fda2fce">brawlstars</a> 
-      <a href="https://vortexvenom428.atabook.org/">atabook</a>.
+      <a href="https://vortexvenom428.atabook.org/">atabook</a>
     </i>
   </p>
+<img width="200" height="200" alt="Happy Good Game Sticker by Brawl Stars - Find   Share on GIPHY" src="https://github.com/user-attachments/assets/2bd39b2a-a92a-4f8c-ad14-28306219cc6f" />
 
 </div>
+  <details align="center">
+    <summary><i>.my epik friends</i></summary>
+    <br>
+    <p>
+    <a href="https://github.com/Blu3Petals">lex</a> 
+      <a href="https://github.com/Togglebitter">solar</a> 
+      <a href="https://github.com/MothSwi">swi</a>
+      <a href="https://github.com/TheMisfortunate">alfy</a>
+    </i>
+  </p>
+  </details>
+
+  <br>
