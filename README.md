@@ -1,5 +1,6 @@
 <div align="center"> wip yall
 
+<img width="800" height="269" alt="pixel-art (1)" src="https://github.com/user-attachments/assets/eca7e4b6-dc8f-46d2-8db7-268ca681ca15" />
   <!-- Your Rad-X banner image goes above or right here -->
 
   <details align="center">
@@ -21,9 +22,9 @@
 
   <p align="center">
     <i>
-      .<a href="YOUR_PINTEREST_LINK">pinterest</a> 
-      <a href="YOUR_BRAWLSTARS_LINK">brawlstars</a> 
-      <a href="YOUR_ATABOOK_LINK">atabook</a>.
+      .<a href="https://cz.pinterest.com/venomvortex738/_created/">pinterest</a> 
+      <a href="https://link.brawlstars.com/?supercell_id&p=23-3ebb73d1-3900-4d24-8467-bbb38fda2fce">brawlstars</a> 
+      <a href="https://vortexvenom428.atabook.org/">atabook</a>.
     </i>
   </p>
 
