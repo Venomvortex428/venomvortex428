@@ -2,7 +2,7 @@
   <p align="center">
 
 
-<img width="500" height="281" alt="pixel-art1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fbc46854-e1c8-4bc3-9b76-02f50db44702" />
+<img width="700" height="394" alt="pixel-art1-ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/fbc46854-e1c8-4bc3-9b76-02f50db44702" />
 
 
 
